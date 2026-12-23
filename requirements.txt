@@ -1,0 +1,4 @@
+
+streamlit>=1.50,<2
+crewai[litellm]==1.15.54
+requests>=2.32,<3
